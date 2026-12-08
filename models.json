@@ -1,0 +1,55 @@
+{
+  "openai/gpt-image-2.6-flare": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "google/nano-banana-pro": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "google/nano-banana-2.1": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "bytedance/seedream-5.0-pro": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "black-forest-labs/flux-2-pro": {
+    "resolution": "1MP",
+    "n": 1
+  },
+  "google/veo-3.1-fast": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "duration": 8
+  },
+  "xai/grok-imagine-video-1.5": {
+    "resolution": "480p",
+    "duration": 5
+  },
+  "minimax/minimax-h3": {
+    "resolution": "768p",
+    "duration": 5
+  },
+  "alibaba/wan-3.0": {
+    "resolution": "720p",
+    "duration": 5
+  },
+  "kling/kling-3.0": {
+    "resolution": "720p",
+    "generate_audio": false,
+    "duration": 5
+  },
+  "bytedance/seedance-2.0": {
+    "resolution": "480p",
+    "duration": 5
+  },
+  "bytedance/seedance-2.5": {
+    "resolution": "480p",
+    "duration": 5
+  },
+  "sand-ai/magi-2": {
+    "duration": 5
+  }
+}
