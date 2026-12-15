@@ -1,6 +1,7 @@
 {
   "openai/gpt-image-2.6-flare": {
     "resolution": "1K",
+    "quality": "low",
     "n": 1
   },
   "google/nano-banana-pro": {
@@ -19,6 +20,26 @@
     "resolution": "1MP",
     "n": 1
   },
+  "google/nano-banana-3": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "black-forest-labs/flux-3.1-image": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "black-forest-labs/flux-3.1-image-fast": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "bytedance/seedream-5.5": {
+    "resolution": "1K",
+    "n": 1
+  },
+  "bytedance/seedream-5.0-flash": {
+    "resolution": "2K",
+    "n": 1
+  },
   "google/veo-3.1-fast": {
     "resolution": "1080p",
     "generate_audio": true,
@@ -34,6 +55,7 @@
   },
   "alibaba/wan-3.0": {
     "resolution": "720p",
+    "generate_audio": false,
     "duration": 5
   },
   "kling/kling-3.0": {
@@ -43,13 +65,60 @@
   },
   "bytedance/seedance-2.0": {
     "resolution": "480p",
+    "generate_audio": false,
     "duration": 5
   },
   "bytedance/seedance-2.5": {
     "resolution": "480p",
+    "generate_audio": false,
     "duration": 5
   },
   "sand-ai/magi-2": {
+    "resolution": "1080p",
+    "generate_audio": false,
     "duration": 5
+  },
+  "black-forest-labs/flux-3.1-video": {
+    "resolution": "720p",
+    "generate_audio": true,
+    "duration": 5
+  },
+  "black-forest-labs/flux-3.1-video-fast": {
+    "resolution": "720p",
+    "generate_audio": true,
+    "duration": 5
+  },
+  "bytedance/seedance-2.5-flash": {
+    "resolution": "480p",
+    "generate_audio": false,
+    "duration": 5
+  },
+  "kling/kling-4.0": {
+    "resolution": "720p",
+    "generate_audio": true,
+    "dynamic_range": "sdr",
+    "duration": 5
+  },
+  "kling/kling-4.0-flash": {
+    "resolution": "720p",
+    "generate_audio": true,
+    "duration": 5
+  },
+  "alibaba/happywan": {
+    "resolution": "480p",
+    "generate_audio": false,
+    "task_type": "auto",
+    "duration": 5
+  },
+  "alibaba/happywan-prime": {
+    "resolution": "480p",
+    "generate_audio": false,
+    "task_type": "auto",
+    "duration": 5
+  },
+  "google/veo-3.1-lite": {
+    "resolution": "720p",
+    "generate_audio": true,
+    "duration": 8
   }
 }
